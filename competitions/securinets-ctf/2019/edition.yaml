@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: securinets-ctf-2019
+competition_id: securinets-ctf
+year: 2019
+name: Securinets 2019
+status: completed
+verification: verified
+dates:
+  start: '2019-03-23'
+  end: '2019-03-24'
+statistics:
+  participant_count: 86
+  challenge_count: null
+references:
+- title: CTFtime event 769
+  url: https://ctftime.org/event/769/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2019/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

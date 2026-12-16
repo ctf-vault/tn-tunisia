@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: fwordctf-2021
+competition_id: fwordctf
+year: 2021
+name: Fword 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-08-27'
+  end: '2021-08-29'
+statistics:
+  participant_count: 97
+  challenge_count: null
+references:
+- title: CTFtime event 1405
+  url: https://ctftime.org/event/1405/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FwordCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

@@ -219,44 +219,44 @@
         {
           "divisions": [],
           "name": "Hack Zone Tunisia 2020",
-          "path": "competitions/hackzonetunisia/2020",
+          "path": "competitions/hack-zone-tunisia/2020",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "hackzonetunisia-2020-main-uncategorized-001",
+                  "id": "hack-zone-tunisia-2020-main-uncategorized-001",
                   "name": "Pwn1",
-                  "path": "competitions/hackzonetunisia/2020/rounds/main/uncategorized/001-pwn1",
+                  "path": "competitions/hack-zone-tunisia/2020/rounds/main/uncategorized/001-pwn1",
                   "slug": "001-pwn1"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hackzonetunisia-2020-main-uncategorized-002",
+                  "id": "hack-zone-tunisia-2020-main-uncategorized-002",
                   "name": "Pwn2",
-                  "path": "competitions/hackzonetunisia/2020/rounds/main/uncategorized/002-pwn2",
+                  "path": "competitions/hack-zone-tunisia/2020/rounds/main/uncategorized/002-pwn2",
                   "slug": "002-pwn2"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hackzonetunisia-2020-main-uncategorized-003",
+                  "id": "hack-zone-tunisia-2020-main-uncategorized-003",
                   "name": "Pwn3",
-                  "path": "competitions/hackzonetunisia/2020/rounds/main/uncategorized/003-pwn3",
+                  "path": "competitions/hack-zone-tunisia/2020/rounds/main/uncategorized/003-pwn3",
                   "slug": "003-pwn3"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/hackzonetunisia/2020/rounds/main"
+              "path": "competitions/hack-zone-tunisia/2020/rounds/main"
             }
           ],
           "year": 2020
         }
       ],
-      "id": "hackzonetunisia",
+      "id": "hack-zone-tunisia",
       "name": "Hack Zone Tunisia",
-      "path": "competitions/hackzonetunisia"
+      "path": "competitions/hack-zone-tunisia"
     },
     {
       "editions": [
@@ -314,36 +314,36 @@
         {
           "divisions": [],
           "name": "Securinets 2019",
-          "path": "competitions/securinets/2019",
+          "path": "competitions/securinets-ctf/2019",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "securinets-2019-qualification-uncategorized-001",
+                  "id": "securinets-ctf-2019-qualification-uncategorized-001",
                   "name": "Baby_one",
-                  "path": "competitions/securinets/2019/rounds/qualification/uncategorized/001-baby-one",
+                  "path": "competitions/securinets-ctf/2019/rounds/qualification/uncategorized/001-baby-one",
                   "slug": "001-baby-one"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "securinets-2019-qualification-uncategorized-002",
+                  "id": "securinets-ctf-2019-qualification-uncategorized-002",
                   "name": "Baby_two",
-                  "path": "competitions/securinets/2019/rounds/qualification/uncategorized/002-baby-two",
+                  "path": "competitions/securinets-ctf/2019/rounds/qualification/uncategorized/002-baby-two",
                   "slug": "002-baby-two"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "securinets-2019-qualification-uncategorized-003",
+                  "id": "securinets-ctf-2019-qualification-uncategorized-003",
                   "name": "Simple",
-                  "path": "competitions/securinets/2019/rounds/qualification/uncategorized/003-simple",
+                  "path": "competitions/securinets-ctf/2019/rounds/qualification/uncategorized/003-simple",
                   "slug": "003-simple"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/securinets/2019/rounds/qualification"
+              "path": "competitions/securinets-ctf/2019/rounds/qualification"
             }
           ],
           "year": 2019
@@ -351,57 +351,57 @@
         {
           "divisions": [],
           "name": "Securinets 2020",
-          "path": "competitions/securinets/2020",
+          "path": "competitions/securinets-ctf/2020",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "securinets-2020-qualification-uncategorized-001",
+                  "id": "securinets-ctf-2020-qualification-uncategorized-001",
                   "name": "CONTROL",
-                  "path": "competitions/securinets/2020/rounds/qualification/uncategorized/001-control",
+                  "path": "competitions/securinets-ctf/2020/rounds/qualification/uncategorized/001-control",
                   "slug": "001-control"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "securinets-2020-qualification-uncategorized-002",
+                  "id": "securinets-ctf-2020-qualification-uncategorized-002",
                   "name": "Digits",
-                  "path": "competitions/securinets/2020/rounds/qualification/uncategorized/002-digits",
+                  "path": "competitions/securinets-ctf/2020/rounds/qualification/uncategorized/002-digits",
                   "slug": "002-digits"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "securinets-2020-qualification-uncategorized-003",
+                  "id": "securinets-ctf-2020-qualification-uncategorized-003",
                   "name": "HouseCleaning",
-                  "path": "competitions/securinets/2020/rounds/qualification/uncategorized/003-housecleaning",
+                  "path": "competitions/securinets-ctf/2020/rounds/qualification/uncategorized/003-housecleaning",
                   "slug": "003-housecleaning"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "securinets-2020-qualification-uncategorized-004",
+                  "id": "securinets-ctf-2020-qualification-uncategorized-004",
                   "name": "UNCRACKABLE",
-                  "path": "competitions/securinets/2020/rounds/qualification/uncategorized/004-uncrackable",
+                  "path": "competitions/securinets-ctf/2020/rounds/qualification/uncategorized/004-uncrackable",
                   "slug": "004-uncrackable"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "securinets-2020-qualification-uncategorized-005",
+                  "id": "securinets-ctf-2020-qualification-uncategorized-005",
                   "name": "WEBBISH",
-                  "path": "competitions/securinets/2020/rounds/qualification/uncategorized/005-webbish",
+                  "path": "competitions/securinets-ctf/2020/rounds/qualification/uncategorized/005-webbish",
                   "slug": "005-webbish"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "securinets-2020-qualification-uncategorized-006",
+                  "id": "securinets-ctf-2020-qualification-uncategorized-006",
                   "name": "Warmup",
-                  "path": "competitions/securinets/2020/rounds/qualification/uncategorized/006-warmup",
+                  "path": "competitions/securinets-ctf/2020/rounds/qualification/uncategorized/006-warmup",
                   "slug": "006-warmup"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/securinets/2020/rounds/qualification"
+              "path": "competitions/securinets-ctf/2020/rounds/qualification"
             }
           ],
           "year": 2020
@@ -409,120 +409,120 @@
         {
           "divisions": [],
           "name": "Securinets 2021",
-          "path": "competitions/securinets/2021",
+          "path": "competitions/securinets-ctf/2021",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "securinets-2021-qualification-crypto-001",
+                  "id": "securinets-ctf-2021-qualification-crypto-001",
                   "name": "MiTM",
-                  "path": "competitions/securinets/2021/rounds/qualification/crypto/001-mitm",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/crypto/001-mitm",
                   "slug": "001-mitm"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2021-qualification-crypto-002",
+                  "id": "securinets-ctf-2021-qualification-crypto-002",
                   "name": "MiTM_Revenge",
-                  "path": "competitions/securinets/2021/rounds/qualification/crypto/002-mitm-revenge",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/crypto/002-mitm-revenge",
                   "slug": "002-mitm-revenge"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2021-qualification-crypto-003",
+                  "id": "securinets-ctf-2021-qualification-crypto-003",
                   "name": "Shilaformi",
-                  "path": "competitions/securinets/2021/rounds/qualification/crypto/003-shilaformi",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/crypto/003-shilaformi",
                   "slug": "003-shilaformi"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2021-qualification-crypto-004",
+                  "id": "securinets-ctf-2021-qualification-crypto-004",
                   "name": "Sign_it",
-                  "path": "competitions/securinets/2021/rounds/qualification/crypto/004-sign-it",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/crypto/004-sign-it",
                   "slug": "004-sign-it"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2021-qualification-crypto-005",
+                  "id": "securinets-ctf-2021-qualification-crypto-005",
                   "name": "Special",
-                  "path": "competitions/securinets/2021/rounds/qualification/crypto/005-special",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/crypto/005-special",
                   "slug": "005-special"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2021-qualification-pwn-001",
+                  "id": "securinets-ctf-2021-qualification-pwn-001",
                   "name": "death_note",
-                  "path": "competitions/securinets/2021/rounds/qualification/pwn/001-death-note",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/pwn/001-death-note",
                   "slug": "001-death-note"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2021-qualification-pwn-002",
+                  "id": "securinets-ctf-2021-qualification-pwn-002",
                   "name": "kill_shot",
-                  "path": "competitions/securinets/2021/rounds/qualification/pwn/002-kill-shot",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/pwn/002-kill-shot",
                   "slug": "002-kill-shot"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2021-qualification-pwn-003",
+                  "id": "securinets-ctf-2021-qualification-pwn-003",
                   "name": "membership_management",
-                  "path": "competitions/securinets/2021/rounds/qualification/pwn/003-membership-management",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/pwn/003-membership-management",
                   "slug": "003-membership-management"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2021-qualification-pwn-004",
+                  "id": "securinets-ctf-2021-qualification-pwn-004",
                   "name": "success",
-                  "path": "competitions/securinets/2021/rounds/qualification/pwn/004-success",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/pwn/004-success",
                   "slug": "004-success"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2021-qualification-rev-001",
+                  "id": "securinets-ctf-2021-qualification-rev-001",
                   "name": "LittleBabyRev",
-                  "path": "competitions/securinets/2021/rounds/qualification/rev/001-littlebabyrev",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/rev/001-littlebabyrev",
                   "slug": "001-littlebabyrev"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2021-qualification-rev-002",
+                  "id": "securinets-ctf-2021-qualification-rev-002",
                   "name": "RUN",
-                  "path": "competitions/securinets/2021/rounds/qualification/rev/002-run",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/rev/002-run",
                   "slug": "002-run"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2021-qualification-rev-003",
+                  "id": "securinets-ctf-2021-qualification-rev-003",
                   "name": "YAY",
-                  "path": "competitions/securinets/2021/rounds/qualification/rev/003-yay",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/rev/003-yay",
                   "slug": "003-yay"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2021-qualification-web-001",
+                  "id": "securinets-ctf-2021-qualification-web-001",
                   "name": "Mixed",
-                  "path": "competitions/securinets/2021/rounds/qualification/web/001-mixed",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/web/001-mixed",
                   "slug": "001-mixed"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2021-qualification-web-002",
+                  "id": "securinets-ctf-2021-qualification-web-002",
                   "name": "Warmup",
-                  "path": "competitions/securinets/2021/rounds/qualification/web/002-warmup",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/web/002-warmup",
                   "slug": "002-warmup"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2021-qualification-web-003",
+                  "id": "securinets-ctf-2021-qualification-web-003",
                   "name": "w3f",
-                  "path": "competitions/securinets/2021/rounds/qualification/web/003-w3f",
+                  "path": "competitions/securinets-ctf/2021/rounds/qualification/web/003-w3f",
                   "slug": "003-w3f"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/securinets/2021/rounds/qualification"
+              "path": "competitions/securinets-ctf/2021/rounds/qualification"
             }
           ],
           "year": 2021
@@ -530,113 +530,113 @@
         {
           "divisions": [],
           "name": "Securinets 2022",
-          "path": "competitions/securinets/2022",
+          "path": "competitions/securinets-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "securinets-2022-qualification-crypto-001",
+                  "id": "securinets-ctf-2022-qualification-crypto-001",
                   "name": "Matrand",
-                  "path": "competitions/securinets/2022/rounds/qualification/crypto/001-matrand",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/crypto/001-matrand",
                   "slug": "001-matrand"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2022-qualification-crypto-002",
+                  "id": "securinets-ctf-2022-qualification-crypto-002",
                   "name": "aes-2",
-                  "path": "competitions/securinets/2022/rounds/qualification/crypto/002-aes-2",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/crypto/002-aes-2",
                   "slug": "002-aes-2"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2022-qualification-crypto-003",
+                  "id": "securinets-ctf-2022-qualification-crypto-003",
                   "name": "escrime",
-                  "path": "competitions/securinets/2022/rounds/qualification/crypto/003-escrime",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/crypto/003-escrime",
                   "slug": "003-escrime"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2022-qualification-crypto-004",
+                  "id": "securinets-ctf-2022-qualification-crypto-004",
                   "name": "sherry",
-                  "path": "competitions/securinets/2022/rounds/qualification/crypto/004-sherry",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/crypto/004-sherry",
                   "slug": "004-sherry"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2022-qualification-crypto-005",
+                  "id": "securinets-ctf-2022-qualification-crypto-005",
                   "name": "well",
-                  "path": "competitions/securinets/2022/rounds/qualification/crypto/005-well",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/crypto/005-well",
                   "slug": "005-well"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2022-qualification-pwn-001",
+                  "id": "securinets-ctf-2022-qualification-pwn-001",
                   "name": "Shellcraft",
-                  "path": "competitions/securinets/2022/rounds/qualification/pwn/001-shellcraft",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/pwn/001-shellcraft",
                   "slug": "001-shellcraft"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2022-qualification-pwn-002",
+                  "id": "securinets-ctf-2022-qualification-pwn-002",
                   "name": "ftp",
-                  "path": "competitions/securinets/2022/rounds/qualification/pwn/002-ftp",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/pwn/002-ftp",
                   "slug": "002-ftp"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2022-qualification-pwn-003",
+                  "id": "securinets-ctf-2022-qualification-pwn-003",
                   "name": "memory",
-                  "path": "competitions/securinets/2022/rounds/qualification/pwn/003-memory",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/pwn/003-memory",
                   "slug": "003-memory"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2022-qualification-pwn-004",
+                  "id": "securinets-ctf-2022-qualification-pwn-004",
                   "name": "xblob",
-                  "path": "competitions/securinets/2022/rounds/qualification/pwn/004-xblob",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/pwn/004-xblob",
                   "slug": "004-xblob"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2022-qualification-rev-001",
+                  "id": "securinets-ctf-2022-qualification-rev-001",
                   "name": "ENIPTX",
-                  "path": "competitions/securinets/2022/rounds/qualification/rev/001-eniptx",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/rev/001-eniptx",
                   "slug": "001-eniptx"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2022-qualification-rev-002",
+                  "id": "securinets-ctf-2022-qualification-rev-002",
                   "name": "SORA1.1",
-                  "path": "competitions/securinets/2022/rounds/qualification/rev/002-sora1-1",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/rev/002-sora1-1",
                   "slug": "002-sora1-1"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2022-qualification-rev-003",
+                  "id": "securinets-ctf-2022-qualification-rev-003",
                   "name": "dot",
-                  "path": "competitions/securinets/2022/rounds/qualification/rev/003-dot",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/rev/003-dot",
                   "slug": "003-dot"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2022-qualification-web-001",
+                  "id": "securinets-ctf-2022-qualification-web-001",
                   "name": "BrokenParr0t",
-                  "path": "competitions/securinets/2022/rounds/qualification/web/001-brokenparr0t",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/web/001-brokenparr0t",
                   "slug": "001-brokenparr0t"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2022-qualification-web-002",
+                  "id": "securinets-ctf-2022-qualification-web-002",
                   "name": "NarutoKeeper",
-                  "path": "competitions/securinets/2022/rounds/qualification/web/002-narutokeeper",
+                  "path": "competitions/securinets-ctf/2022/rounds/qualification/web/002-narutokeeper",
                   "slug": "002-narutokeeper"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/securinets/2022/rounds/qualification"
+              "path": "competitions/securinets-ctf/2022/rounds/qualification"
             }
           ],
           "year": 2022
@@ -644,148 +644,148 @@
         {
           "divisions": [],
           "name": "Securinets 2023",
-          "path": "competitions/securinets/2023",
+          "path": "competitions/securinets-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "securinets-2023-qualification-crypto-001",
+                  "id": "securinets-ctf-2023-qualification-crypto-001",
                   "name": "DigestiveV2",
-                  "path": "competitions/securinets/2023/rounds/qualification/crypto/001-digestivev2",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/crypto/001-digestivev2",
                   "slug": "001-digestivev2"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2023-qualification-crypto-002",
+                  "id": "securinets-ctf-2023-qualification-crypto-002",
                   "name": "Farfour_Post_Quantom",
-                  "path": "competitions/securinets/2023/rounds/qualification/crypto/002-farfour-post-quantom",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/crypto/002-farfour-post-quantom",
                   "slug": "002-farfour-post-quantom"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2023-qualification-crypto-003",
+                  "id": "securinets-ctf-2023-qualification-crypto-003",
                   "name": "PolyLCG",
-                  "path": "competitions/securinets/2023/rounds/qualification/crypto/003-polylcg",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/crypto/003-polylcg",
                   "slug": "003-polylcg"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2023-qualification-crypto-004",
+                  "id": "securinets-ctf-2023-qualification-crypto-004",
                   "name": "TTSign2",
-                  "path": "competitions/securinets/2023/rounds/qualification/crypto/004-ttsign2",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/crypto/004-ttsign2",
                   "slug": "004-ttsign2"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2023-qualification-crypto-005",
+                  "id": "securinets-ctf-2023-qualification-crypto-005",
                   "name": "TTsign",
-                  "path": "competitions/securinets/2023/rounds/qualification/crypto/005-ttsign",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/crypto/005-ttsign",
                   "slug": "005-ttsign"
                 },
                 {
                   "category": "misc",
-                  "id": "securinets-2023-qualification-misc-001",
+                  "id": "securinets-ctf-2023-qualification-misc-001",
                   "name": "Couch_Potato",
-                  "path": "competitions/securinets/2023/rounds/qualification/misc/001-couch-potato",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/misc/001-couch-potato",
                   "slug": "001-couch-potato"
                 },
                 {
                   "category": "misc",
-                  "id": "securinets-2023-qualification-misc-002",
+                  "id": "securinets-ctf-2023-qualification-misc-002",
                   "name": "Raf_Hide",
-                  "path": "competitions/securinets/2023/rounds/qualification/misc/002-raf-hide",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/misc/002-raf-hide",
                   "slug": "002-raf-hide"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2023-qualification-pwn-001",
+                  "id": "securinets-ctf-2023-qualification-pwn-001",
                   "name": "Admin_Service",
-                  "path": "competitions/securinets/2023/rounds/qualification/pwn/001-admin-service",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/pwn/001-admin-service",
                   "slug": "001-admin-service"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2023-qualification-pwn-002",
+                  "id": "securinets-ctf-2023-qualification-pwn-002",
                   "name": "Execute_as_a_service",
-                  "path": "competitions/securinets/2023/rounds/qualification/pwn/002-execute-as-a-service",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/pwn/002-execute-as-a-service",
                   "slug": "002-execute-as-a-service"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2023-qualification-pwn-003",
+                  "id": "securinets-ctf-2023-qualification-pwn-003",
                   "name": "One_is_enough",
-                  "path": "competitions/securinets/2023/rounds/qualification/pwn/003-one-is-enough",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/pwn/003-one-is-enough",
                   "slug": "003-one-is-enough"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2023-qualification-pwn-004",
+                  "id": "securinets-ctf-2023-qualification-pwn-004",
                   "name": "Swix",
-                  "path": "competitions/securinets/2023/rounds/qualification/pwn/004-swix",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/pwn/004-swix",
                   "slug": "004-swix"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2023-qualification-pwn-005",
+                  "id": "securinets-ctf-2023-qualification-pwn-005",
                   "name": "ret2libc",
-                  "path": "competitions/securinets/2023/rounds/qualification/pwn/005-ret2libc",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/pwn/005-ret2libc",
                   "slug": "005-ret2libc"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2023-qualification-rev-001",
+                  "id": "securinets-ctf-2023-qualification-rev-001",
                   "name": "DaijinVM",
-                  "path": "competitions/securinets/2023/rounds/qualification/rev/001-daijinvm",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/rev/001-daijinvm",
                   "slug": "001-daijinvm"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2023-qualification-rev-002",
+                  "id": "securinets-ctf-2023-qualification-rev-002",
                   "name": "Navigator",
-                  "path": "competitions/securinets/2023/rounds/qualification/rev/002-navigator",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/rev/002-navigator",
                   "slug": "002-navigator"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2023-qualification-rev-003",
+                  "id": "securinets-ctf-2023-qualification-rev-003",
                   "name": "Tomojiski",
-                  "path": "competitions/securinets/2023/rounds/qualification/rev/003-tomojiski",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/rev/003-tomojiski",
                   "slug": "003-tomojiski"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2023-qualification-web-001",
+                  "id": "securinets-ctf-2023-qualification-web-001",
                   "name": "0_CSP",
-                  "path": "competitions/securinets/2023/rounds/qualification/web/001-0-csp",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/web/001-0-csp",
                   "slug": "001-0-csp"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2023-qualification-web-002",
+                  "id": "securinets-ctf-2023-qualification-web-002",
                   "name": "Giancardi_Bank",
-                  "path": "competitions/securinets/2023/rounds/qualification/web/002-giancardi-bank",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/web/002-giancardi-bank",
                   "slug": "002-giancardi-bank"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2023-qualification-web-003",
+                  "id": "securinets-ctf-2023-qualification-web-003",
                   "name": "Pinder",
-                  "path": "competitions/securinets/2023/rounds/qualification/web/003-pinder",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/web/003-pinder",
                   "slug": "003-pinder"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2023-qualification-web-004",
+                  "id": "securinets-ctf-2023-qualification-web-004",
                   "name": "mark4archive",
-                  "path": "competitions/securinets/2023/rounds/qualification/web/004-mark4archive",
+                  "path": "competitions/securinets-ctf/2023/rounds/qualification/web/004-mark4archive",
                   "slug": "004-mark4archive"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/securinets/2023/rounds/qualification"
+              "path": "competitions/securinets-ctf/2023/rounds/qualification"
             }
           ],
           "year": 2023
@@ -793,71 +793,71 @@
         {
           "divisions": [],
           "name": "Securinets 2024",
-          "path": "competitions/securinets/2024",
+          "path": "competitions/securinets-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "forensics",
-                  "id": "securinets-2024-qualification-forensics-001",
+                  "id": "securinets-ctf-2024-qualification-forensics-001",
                   "name": "Where_is_My_Secert",
-                  "path": "competitions/securinets/2024/rounds/qualification/forensics/001-where-is-my-secert",
+                  "path": "competitions/securinets-ctf/2024/rounds/qualification/forensics/001-where-is-my-secert",
                   "slug": "001-where-is-my-secert"
                 },
                 {
                   "category": "misc",
-                  "id": "securinets-2024-qualification-misc-001",
+                  "id": "securinets-ctf-2024-qualification-misc-001",
                   "name": "PIN",
-                  "path": "competitions/securinets/2024/rounds/qualification/misc/001-pin",
+                  "path": "competitions/securinets-ctf/2024/rounds/qualification/misc/001-pin",
                   "slug": "001-pin"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2024-qualification-pwn-001",
+                  "id": "securinets-ctf-2024-qualification-pwn-001",
                   "name": "Blind_Firewall",
-                  "path": "competitions/securinets/2024/rounds/qualification/pwn/001-blind-firewall",
+                  "path": "competitions/securinets-ctf/2024/rounds/qualification/pwn/001-blind-firewall",
                   "slug": "001-blind-firewall"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2024-qualification-pwn-002",
+                  "id": "securinets-ctf-2024-qualification-pwn-002",
                   "name": "I_HATE_PHP",
-                  "path": "competitions/securinets/2024/rounds/qualification/pwn/002-i-hate-php",
+                  "path": "competitions/securinets-ctf/2024/rounds/qualification/pwn/002-i-hate-php",
                   "slug": "002-i-hate-php"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2024-qualification-pwn-003",
+                  "id": "securinets-ctf-2024-qualification-pwn-003",
                   "name": "Java",
-                  "path": "competitions/securinets/2024/rounds/qualification/pwn/003-java",
+                  "path": "competitions/securinets-ctf/2024/rounds/qualification/pwn/003-java",
                   "slug": "003-java"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2024-qualification-rev-001",
+                  "id": "securinets-ctf-2024-qualification-rev-001",
                   "name": "4thTemple",
-                  "path": "competitions/securinets/2024/rounds/qualification/rev/001-4thtemple",
+                  "path": "competitions/securinets-ctf/2024/rounds/qualification/rev/001-4thtemple",
                   "slug": "001-4thtemple"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2024-qualification-rev-002",
+                  "id": "securinets-ctf-2024-qualification-rev-002",
                   "name": "Exodia",
-                  "path": "competitions/securinets/2024/rounds/qualification/rev/002-exodia",
+                  "path": "competitions/securinets-ctf/2024/rounds/qualification/rev/002-exodia",
                   "slug": "002-exodia"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2024-qualification-web-001",
+                  "id": "securinets-ctf-2024-qualification-web-001",
                   "name": "MeMent0o",
-                  "path": "competitions/securinets/2024/rounds/qualification/web/001-mement0o",
+                  "path": "competitions/securinets-ctf/2024/rounds/qualification/web/001-mement0o",
                   "slug": "001-mement0o"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/securinets/2024/rounds/qualification"
+              "path": "competitions/securinets-ctf/2024/rounds/qualification"
             }
           ],
           "year": 2024
@@ -865,155 +865,155 @@
         {
           "divisions": [],
           "name": "Securinets 2025",
-          "path": "competitions/securinets/2025",
+          "path": "competitions/securinets-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "securinets-2025-qualification-crypto-001",
+                  "id": "securinets-ctf-2025-qualification-crypto-001",
                   "name": "Exclusive",
-                  "path": "competitions/securinets/2025/rounds/qualification/crypto/001-exclusive",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/crypto/001-exclusive",
                   "slug": "001-exclusive"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2025-qualification-crypto-002",
+                  "id": "securinets-ctf-2025-qualification-crypto-002",
                   "name": "Fl0pper_Zer1",
-                  "path": "competitions/securinets/2025/rounds/qualification/crypto/002-fl0pper-zer1",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/crypto/002-fl0pper-zer1",
                   "slug": "002-fl0pper-zer1"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2025-qualification-crypto-003",
+                  "id": "securinets-ctf-2025-qualification-crypto-003",
                   "name": "Fl1pper_Zer0",
-                  "path": "competitions/securinets/2025/rounds/qualification/crypto/003-fl1pper-zer0",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/crypto/003-fl1pper-zer0",
                   "slug": "003-fl1pper-zer0"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2025-qualification-crypto-004",
+                  "id": "securinets-ctf-2025-qualification-crypto-004",
                   "name": "XTaSy",
-                  "path": "competitions/securinets/2025/rounds/qualification/crypto/004-xtasy",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/crypto/004-xtasy",
                   "slug": "004-xtasy"
                 },
                 {
                   "category": "forensics",
-                  "id": "securinets-2025-qualification-forensics-001",
+                  "id": "securinets-ctf-2025-qualification-forensics-001",
                   "name": "Lost_File",
-                  "path": "competitions/securinets/2025/rounds/qualification/forensics/001-lost-file",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/forensics/001-lost-file",
                   "slug": "001-lost-file"
                 },
                 {
                   "category": "forensics",
-                  "id": "securinets-2025-qualification-forensics-002",
+                  "id": "securinets-ctf-2025-qualification-forensics-002",
                   "name": "Recovery",
-                  "path": "competitions/securinets/2025/rounds/qualification/forensics/002-recovery",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/forensics/002-recovery",
                   "slug": "002-recovery"
                 },
                 {
                   "category": "forensics",
-                  "id": "securinets-2025-qualification-forensics-003",
+                  "id": "securinets-ctf-2025-qualification-forensics-003",
                   "name": "Silent_Visitor",
-                  "path": "competitions/securinets/2025/rounds/qualification/forensics/003-silent-visitor",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/forensics/003-silent-visitor",
                   "slug": "003-silent-visitor"
                 },
                 {
                   "category": "misc",
-                  "id": "securinets-2025-qualification-misc-001",
+                  "id": "securinets-ctf-2025-qualification-misc-001",
                   "name": "Easy_Jail",
-                  "path": "competitions/securinets/2025/rounds/qualification/misc/001-easy-jail",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/misc/001-easy-jail",
                   "slug": "001-easy-jail"
                 },
                 {
                   "category": "misc",
-                  "id": "securinets-2025-qualification-misc-002",
+                  "id": "securinets-ctf-2025-qualification-misc-002",
                   "name": "md7",
-                  "path": "competitions/securinets/2025/rounds/qualification/misc/002-md7",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/misc/002-md7",
                   "slug": "002-md7"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2025-qualification-pwn-001",
+                  "id": "securinets-ctf-2025-qualification-pwn-001",
                   "name": "Sukunahikona",
-                  "path": "competitions/securinets/2025/rounds/qualification/pwn/001-sukunahikona",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/pwn/001-sukunahikona",
                   "slug": "001-sukunahikona"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2025-qualification-pwn-002",
+                  "id": "securinets-ctf-2025-qualification-pwn-002",
                   "name": "V_tables",
-                  "path": "competitions/securinets/2025/rounds/qualification/pwn/002-v-tables",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/pwn/002-v-tables",
                   "slug": "002-v-tables"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2025-qualification-pwn-003",
+                  "id": "securinets-ctf-2025-qualification-pwn-003",
                   "name": "push_pull_pops",
-                  "path": "competitions/securinets/2025/rounds/qualification/pwn/003-push-pull-pops",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/pwn/003-push-pull-pops",
                   "slug": "003-push-pull-pops"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2025-qualification-pwn-004",
+                  "id": "securinets-ctf-2025-qualification-pwn-004",
                   "name": "push_pull_pops_REVENGE",
-                  "path": "competitions/securinets/2025/rounds/qualification/pwn/004-push-pull-pops-revenge",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/pwn/004-push-pull-pops-revenge",
                   "slug": "004-push-pull-pops-revenge"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2025-qualification-pwn-005",
+                  "id": "securinets-ctf-2025-qualification-pwn-005",
                   "name": "spell_manager",
-                  "path": "competitions/securinets/2025/rounds/qualification/pwn/005-spell-manager",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/pwn/005-spell-manager",
                   "slug": "005-spell-manager"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2025-qualification-pwn-006",
+                  "id": "securinets-ctf-2025-qualification-pwn-006",
                   "name": "zip++",
-                  "path": "competitions/securinets/2025/rounds/qualification/pwn/006-zip",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/pwn/006-zip",
                   "slug": "006-zip"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2025-qualification-rev-001",
+                  "id": "securinets-ctf-2025-qualification-rev-001",
                   "name": "BR34K_0F_STACK",
-                  "path": "competitions/securinets/2025/rounds/qualification/rev/001-br34k-0f-stack",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/rev/001-br34k-0f-stack",
                   "slug": "001-br34k-0f-stack"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2025-qualification-rev-002",
+                  "id": "securinets-ctf-2025-qualification-rev-002",
                   "name": "C0d3_Fu5",
-                  "path": "competitions/securinets/2025/rounds/qualification/rev/002-c0d3-fu5",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/rev/002-c0d3-fu5",
                   "slug": "002-c0d3-fu5"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2025-qualification-rev-003",
+                  "id": "securinets-ctf-2025-qualification-rev-003",
                   "name": "Crab",
-                  "path": "competitions/securinets/2025/rounds/qualification/rev/003-crab",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/rev/003-crab",
                   "slug": "003-crab"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2025-qualification-web-001",
+                  "id": "securinets-ctf-2025-qualification-web-001",
                   "name": "Puzzle",
-                  "path": "competitions/securinets/2025/rounds/qualification/web/001-puzzle",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/web/001-puzzle",
                   "slug": "001-puzzle"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2025-qualification-web-002",
+                  "id": "securinets-ctf-2025-qualification-web-002",
                   "name": "S3cret5",
-                  "path": "competitions/securinets/2025/rounds/qualification/web/002-s3cret5",
+                  "path": "competitions/securinets-ctf/2025/rounds/qualification/web/002-s3cret5",
                   "slug": "002-s3cret5"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/securinets/2025/rounds/qualification"
+              "path": "competitions/securinets-ctf/2025/rounds/qualification"
             }
           ],
           "year": 2025
@@ -1021,184 +1021,184 @@
         {
           "divisions": [],
           "name": "Securinets 2026",
-          "path": "competitions/securinets/2026",
+          "path": "competitions/securinets-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "securinets-2026-qualification-crypto-001",
+                  "id": "securinets-ctf-2026-qualification-crypto-001",
                   "name": "Misdirection_Part_1",
-                  "path": "competitions/securinets/2026/rounds/qualification/crypto/001-misdirection-part-1",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/crypto/001-misdirection-part-1",
                   "slug": "001-misdirection-part-1"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2026-qualification-crypto-002",
+                  "id": "securinets-ctf-2026-qualification-crypto-002",
                   "name": "Misdirection_Part_2",
-                  "path": "competitions/securinets/2026/rounds/qualification/crypto/002-misdirection-part-2",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/crypto/002-misdirection-part-2",
                   "slug": "002-misdirection-part-2"
                 },
                 {
                   "category": "crypto",
-                  "id": "securinets-2026-qualification-crypto-003",
+                  "id": "securinets-ctf-2026-qualification-crypto-003",
                   "name": "Old_Calculator",
-                  "path": "competitions/securinets/2026/rounds/qualification/crypto/003-old-calculator",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/crypto/003-old-calculator",
                   "slug": "003-old-calculator"
                 },
                 {
                   "category": "forensics",
-                  "id": "securinets-2026-qualification-forensics-001",
+                  "id": "securinets-ctf-2026-qualification-forensics-001",
                   "name": "DumPwn",
-                  "path": "competitions/securinets/2026/rounds/qualification/forensics/001-dumpwn",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/forensics/001-dumpwn",
                   "slug": "001-dumpwn"
                 },
                 {
                   "category": "forensics",
-                  "id": "securinets-2026-qualification-forensics-002",
+                  "id": "securinets-ctf-2026-qualification-forensics-002",
                   "name": "Silent_Tone",
-                  "path": "competitions/securinets/2026/rounds/qualification/forensics/002-silent-tone",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/forensics/002-silent-tone",
                   "slug": "002-silent-tone"
                 },
                 {
                   "category": "hardware",
-                  "id": "securinets-2026-qualification-hardware-001",
+                  "id": "securinets-ctf-2026-qualification-hardware-001",
                   "name": "A_Whisper_in_the_Air",
-                  "path": "competitions/securinets/2026/rounds/qualification/hardware/001-a-whisper-in-the-air",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/hardware/001-a-whisper-in-the-air",
                   "slug": "001-a-whisper-in-the-air"
                 },
                 {
                   "category": "hardware",
-                  "id": "securinets-2026-qualification-hardware-002",
+                  "id": "securinets-ctf-2026-qualification-hardware-002",
                   "name": "Gelatino",
-                  "path": "competitions/securinets/2026/rounds/qualification/hardware/002-gelatino",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/hardware/002-gelatino",
                   "slug": "002-gelatino"
                 },
                 {
                   "category": "mobile",
-                  "id": "securinets-2026-qualification-mobile-001",
+                  "id": "securinets-ctf-2026-qualification-mobile-001",
                   "name": "Backdrop",
-                  "path": "competitions/securinets/2026/rounds/qualification/mobile/001-backdrop",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/mobile/001-backdrop",
                   "slug": "001-backdrop"
                 },
                 {
                   "category": "osint",
-                  "id": "securinets-2026-qualification-osint-001",
+                  "id": "securinets-ctf-2026-qualification-osint-001",
                   "name": "Murder",
-                  "path": "competitions/securinets/2026/rounds/qualification/osint/001-murder",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/osint/001-murder",
                   "slug": "001-murder"
                 },
                 {
                   "category": "osint",
-                  "id": "securinets-2026-qualification-osint-002",
+                  "id": "securinets-ctf-2026-qualification-osint-002",
                   "name": "RabbitHole",
-                  "path": "competitions/securinets/2026/rounds/qualification/osint/002-rabbithole",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/osint/002-rabbithole",
                   "slug": "002-rabbithole"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2026-qualification-pwn-001",
+                  "id": "securinets-ctf-2026-qualification-pwn-001",
                   "name": "House_of_ekko",
-                  "path": "competitions/securinets/2026/rounds/qualification/pwn/001-house-of-ekko",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/pwn/001-house-of-ekko",
                   "slug": "001-house-of-ekko"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2026-qualification-pwn-002",
+                  "id": "securinets-ctf-2026-qualification-pwn-002",
                   "name": "House_of_ekko_revenge",
-                  "path": "competitions/securinets/2026/rounds/qualification/pwn/002-house-of-ekko-revenge",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/pwn/002-house-of-ekko-revenge",
                   "slug": "002-house-of-ekko-revenge"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2026-qualification-pwn-003",
+                  "id": "securinets-ctf-2026-qualification-pwn-003",
                   "name": "Over_flow",
-                  "path": "competitions/securinets/2026/rounds/qualification/pwn/003-over-flow",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/pwn/003-over-flow",
                   "slug": "003-over-flow"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2026-qualification-pwn-004",
+                  "id": "securinets-ctf-2026-qualification-pwn-004",
                   "name": "Void",
-                  "path": "competitions/securinets/2026/rounds/qualification/pwn/004-void",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/pwn/004-void",
                   "slug": "004-void"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2026-qualification-pwn-005",
+                  "id": "securinets-ctf-2026-qualification-pwn-005",
                   "name": "bitflip",
-                  "path": "competitions/securinets/2026/rounds/qualification/pwn/005-bitflip",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/pwn/005-bitflip",
                   "slug": "005-bitflip"
                 },
                 {
                   "category": "pwn",
-                  "id": "securinets-2026-qualification-pwn-006",
+                  "id": "securinets-ctf-2026-qualification-pwn-006",
                   "name": "crust",
-                  "path": "competitions/securinets/2026/rounds/qualification/pwn/006-crust",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/pwn/006-crust",
                   "slug": "006-crust"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2026-qualification-rev-001",
+                  "id": "securinets-ctf-2026-qualification-rev-001",
                   "name": "CUR53D_ENTR0PY",
-                  "path": "competitions/securinets/2026/rounds/qualification/rev/001-cur53d-entr0py",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/rev/001-cur53d-entr0py",
                   "slug": "001-cur53d-entr0py"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2026-qualification-rev-002",
+                  "id": "securinets-ctf-2026-qualification-rev-002",
                   "name": "Encrypt",
-                  "path": "competitions/securinets/2026/rounds/qualification/rev/002-encrypt",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/rev/002-encrypt",
                   "slug": "002-encrypt"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2026-qualification-rev-003",
+                  "id": "securinets-ctf-2026-qualification-rev-003",
                   "name": "NightFall",
-                  "path": "competitions/securinets/2026/rounds/qualification/rev/003-nightfall",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/rev/003-nightfall",
                   "slug": "003-nightfall"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2026-qualification-rev-004",
+                  "id": "securinets-ctf-2026-qualification-rev-004",
                   "name": "OM3GA",
-                  "path": "competitions/securinets/2026/rounds/qualification/rev/004-om3ga",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/rev/004-om3ga",
                   "slug": "004-om3ga"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2026-qualification-rev-005",
+                  "id": "securinets-ctf-2026-qualification-rev-005",
                   "name": "letmethink",
-                  "path": "competitions/securinets/2026/rounds/qualification/rev/005-letmethink",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/rev/005-letmethink",
                   "slug": "005-letmethink"
                 },
                 {
                   "category": "rev",
-                  "id": "securinets-2026-qualification-rev-006",
+                  "id": "securinets-ctf-2026-qualification-rev-006",
                   "name": "revenant",
-                  "path": "competitions/securinets/2026/rounds/qualification/rev/006-revenant",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/rev/006-revenant",
                   "slug": "006-revenant"
                 },
                 {
                   "category": "web",
-                  "id": "securinets-2026-qualification-web-001",
+                  "id": "securinets-ctf-2026-qualification-web-001",
                   "name": "nyoom",
-                  "path": "competitions/securinets/2026/rounds/qualification/web/001-nyoom",
+                  "path": "competitions/securinets-ctf/2026/rounds/qualification/web/001-nyoom",
                   "slug": "001-nyoom"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/securinets/2026/rounds/qualification"
+              "path": "competitions/securinets-ctf/2026/rounds/qualification"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "securinets",
+      "id": "securinets-ctf",
       "name": "Securinets",
-      "path": "competitions/securinets"
+      "path": "competitions/securinets-ctf"
     }
   ],
   "schema_version": "1.0"

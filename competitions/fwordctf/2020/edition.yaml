@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: fwordctf-2020
+competition_id: fwordctf
+year: 2020
+name: Fword 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-08-29'
+  end: '2020-08-30'
+statistics:
+  participant_count: 204
+  challenge_count: null
+references:
+- title: CTFtime event 1066
+  url: https://ctftime.org/event/1066/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FwordCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

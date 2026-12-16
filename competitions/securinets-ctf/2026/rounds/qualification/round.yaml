@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: securinets-ctf
+edition_year: 2026
+division_id: null
+name: Qualifiers
+original_name: 2026 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2026-10-17'
+  end: '2026-10-18'
+statistics:
+  challenge_count: 23
+  participant_count: 303
+references:
+- title: CTFtime event 3364
+  url: https://ctftime.org/event/3364/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2026/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

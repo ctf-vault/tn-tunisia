@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: securinets-ctf
+name: Securinets
+country: TN
+organizer:
+  name: Securinets
+  website: https://insat.rnu.tn/
+website: https://ctf.securinets.tn/
+description: Securinets is a capture-the-flag competition organised by Securinets. The archive contains 8 edition(s), from 2019 to 2026.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/105/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 769
+  url: https://ctftime.org/event/769/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1016
+  url: https://ctftime.org/event/1016/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1308
+  url: https://ctftime.org/event/1308/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1617
+  url: https://ctftime.org/event/1617/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1874
+  url: https://ctftime.org/event/1874/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2520
+  url: https://ctftime.org/event/2520/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2884
+  url: https://ctftime.org/event/2884/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3364
+  url: https://ctftime.org/event/3364/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

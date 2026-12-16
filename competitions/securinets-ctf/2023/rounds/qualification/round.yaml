@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: securinets-ctf
+edition_year: 2023
+division_id: null
+name: Qualifiers
+original_name: 2023 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2023-08-05'
+  end: '2023-08-06'
+statistics:
+  challenge_count: 19
+  participant_count: 113
+references:
+- title: CTFtime event 1874
+  url: https://ctftime.org/event/1874/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2023/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

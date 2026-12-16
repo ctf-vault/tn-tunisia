@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: securinets-ctf-2020
+competition_id: securinets-ctf
+year: 2020
+name: Securinets 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-03-21'
+  end: '2020-03-22'
+statistics:
+  participant_count: 107
+  challenge_count: null
+references:
+- title: CTFtime event 1016
+  url: https://ctftime.org/event/1016/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Securinets/2020/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
